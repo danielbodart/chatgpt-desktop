@@ -47,7 +47,7 @@ This one:
 ```nix
 {
   inputs = {
-    nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.05";
+    nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
     chatgpt-desktop.url = "github:danielbodart/chatgpt-desktop";
   };
 
@@ -130,7 +130,7 @@ sed -n "s/^SIGNING_KEY_BASE64='\(.*\)'$/\1/p" control/postinst | base64 -d |
 ## Channels
 
 - **Nix**: take the flake as an input and enable `nixosModules.default`, or
-  install `packages.<system>.default`. Built by nixpkgs (nixos-26.05) from
+  install `packages.<system>.default`. Built by nixpkgs (nixos-unstable) from
   OpenAI's signed `.deb` for amd64 and arm64; CI pushes the packages to
   `https://danielbodart.cachix.org` (see [Binary cache](#binary-cache)). No
   `inputs.nixpkgs.follows`: the app is patched against this flake's nixpkgs
@@ -157,7 +157,7 @@ request raised with the default token does not trigger workflows, so an
 auto-merged one would land without ever having been built.
 
 Once a week, Sunday 21:23 UTC, a separate workflow, the Weekly update, moves
-`flake.lock` (nixpkgs, on nixos-26.05), built and run the same way before it
+`flake.lock` (nixpkgs, on nixos-unstable), built and run the same way before it
 lands as `Weekly update: <inputs>`. That is not a release, so it gets no tag.
 
 Nothing about this changes when you pin a tag. `nix flake update` is still the

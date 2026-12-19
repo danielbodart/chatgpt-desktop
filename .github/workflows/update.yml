@@ -1,7 +1,7 @@
 name: Weekly update
 
 # The weekly update every danielbodart repository has, Sunday 21:23 UTC. It
-# moves every flake input (nixpkgs, on nixos-26.05). There is no mise
+# moves every flake input (nixpkgs, on nixos-unstable). There is no mise
 # toolchain, language dependency or base image to move: Nix is this
 # repository's only channel, repackaging a vendor .deb. New upstream versions
 # of the app are polled hourly by upstream.yml, which is what tags and
@@ -12,7 +12,7 @@ name: Weekly update
 # take the result prebuilt from Cachix rather than following their own
 # nixpkgs. So a stale lock is a stale set of libraries in everyone's closure,
 # and a second copy of them alongside the system's. nix-config takes its own
-# update two hours later, at 23:23, on the same nixos-26.05, so the two
+# update two hours later, at 23:23, on the same nixos-unstable, so the two
 # usually settle on the same revision and share those store paths.
 #
 # The moved lock is built and run on both architectures, and its packages
