@@ -1,17 +1,17 @@
 {
-  "version": "26.1215.61830",
+  "version": "26.1218.42203",
   "sources": {
     "x86_64-linux": {
       "debianArch": "amd64",
-      "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.1215.61830_amd64.deb",
-      "hash": "sha256-Dt/4UNqI9ByNST8t111NsMh/lny3oqLFLxtXX/Hs+vw=",
-      "size": 538236458
+      "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.1218.42203_amd64.deb",
+      "hash": "sha256-1N+yHQpouLFPbTHb5W/f78MoVfowpHgXvTW6a5pTDEs=",
+      "size": 541006926
     },
     "aarch64-linux": {
       "debianArch": "arm64",
-      "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.1215.61830_arm64.deb",
-      "hash": "sha256-PBiNFnHU9GJMJW0xBSbsoaWV/PU2IIL0VaQHl5Tp0T4=",
-      "size": 523793890
+      "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.1218.42203_arm64.deb",
+      "hash": "sha256-HcoY+hBLzfHC3xWBrLeg1CkI1WXUGLOUzPXbQodCxqA=",
+      "size": 525926514
     }
   }
 }
